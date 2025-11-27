@@ -22,9 +22,14 @@ final directories = <_widgetbook.WidgetbookNode>[
         name: 'MyButton',
         useCases: [
           _widgetbook.WidgetbookUseCase(
+            name: 'Colored',
+            builder: _widgetbook_workspace_usecases_my_button
+                .buildMyButtonColoredUseCase,
+          ),
+          _widgetbook.WidgetbookUseCase(
             name: 'Default',
-            builder:
-                _widgetbook_workspace_usecases_my_button.buildMyButtonUseCase,
+            builder: _widgetbook_workspace_usecases_my_button
+                .buildMyButtonDefaultUseCase,
           ),
         ],
       ),
